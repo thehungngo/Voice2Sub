@@ -26,4 +26,4 @@ Describe how you would use this feature.
 
 ## Additional context
 
-Add screenshots, examples, or related tools if useful.
+Add screenshots or examples if useful, but remove any private media, personal data, credentials and license information before posting.

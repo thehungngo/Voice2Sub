@@ -26,13 +26,21 @@ What happened instead?
 
 ## Voice2Sub version
 
-Example: v1.1.3
+Enter the exact installed version shown in the app.
+
+## Install method
+
+Windows MSI / Microsoft Store / macOS DMG / Linux DEB / Linux portable
 
 ## Operating system
 
 - Windows:
 - macOS:
 - Linux:
+
+## Model and processing device (if relevant)
+
+Selected model, CPU/CUDA/Metal, GPU/driver version if applicable.
 
 ## Input file type
 
@@ -44,7 +52,7 @@ Example: SRT, VTT, TXT, LRC, CSV, JSON
 
 ## Logs or screenshots
 
-Attach screenshots or relevant error logs if available.
+Attach only redacted screenshots or relevant log excerpts. Do not post private media or transcripts, license keys, credentials, account identifiers or private file paths.
 
 ## Additional context
 
