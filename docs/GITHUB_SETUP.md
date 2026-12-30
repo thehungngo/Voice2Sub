@@ -1,66 +1,20 @@
-# GitHub setup checklist for Voice2Sub
+# Maintaining Voice2Sub public product documentation
 
-Use this repository as a public product page for GitHub SEO, release history and support.
+This repository is a public product and support repository, not the application source repository. Do not include proprietary program sources, backend code, credentials, customer data, build logs, or private QA artifacts.
 
-## Repository description
+## Repository information
 
-Set the GitHub About description to:
+- Description: Local-first AI subtitle generator and editor for Windows, macOS, and Linux.
+- Website: https://voice2sub.pro.vn/
+- Topics: subtitle-generation, speech-to-text, transcription, local AI, Whisper, platform and acceleration terms that reflect the actual app.
 
-AI subtitle generator and speech-to-text desktop app for video/audio. Local Whisper AI transcription, SRT/VTT/TXT/LRC/CSV export, Windows, macOS, Linux, CUDA and Metal support.
+## Publishing a new public version
 
-## Website
+1. Verify the version, date, public installer links, platform requirements, changelog, and official update manifest against the live product website.
+2. Update `README.md`, `README.vi.md`, and prepend the new release to `CHANGELOG.md`. Retain older release entries unchanged.
+3. Create the version's GitHub Release with the existing `vX.Y.Z` tag convention and mark it latest once the direct-download release is public.
+4. Link to [official downloads](https://voice2sub.pro.vn/download) and [release notes](https://voice2sub.pro.vn/whats-new). Do not duplicate the installers on GitHub; keep the verified website/CDN distribution as the source of truth.
+5. Separate direct build availability from Microsoft Store certification/publication. Do not claim notarization or other signing status unless verified.
+6. Verify the rendered README, changelog and GitHub latest release, including links. Do not move or delete historical release tags.
 
-https://voice2sub.pro.vn/
-
-## Topics
-
-GitHub allows up to 20 topics. Use these:
-
-- ai-subtitles
-- subtitle-generator
-- speech-to-text
-- transcription
-- whisper
-- whisper-ai
-- video-to-text
-- audio-to-text
-- srt
-- vtt
-- desktop-app
-- windows
-- macos
-- linux
-- cuda
-- metal
-- avalonia
-- dotnet
-- local-ai
-- offline-transcription
-
-Remove unrelated topics such as `config` or `github-config`.
-
-## Files to upload
-
-- README.md
-- README.vi.md
-- CHANGELOG.md
-- SUPPORT.md
-- SECURITY.md
-- docs/GITHUB_SETUP.md
-- .github/ISSUE_TEMPLATE/bug_report.md
-- .github/ISSUE_TEMPLATE/feature_request.md
-
-## Recommended GitHub releases
-
-Create GitHub Releases for public version history:
-
-- v1.0.5 — Voice2Sub v1.0.5 — Linux support and smoother performance
-- v1.0.4 — Voice2Sub v1.0.4 — Improved license management and safer updates
-- v1.0.3 — Voice2Sub v1.0.3 — Runtime compatibility checks and clearer diagnostics
-- v1.0.2 — Voice2Sub v1.0.2 — In-app CUDA setup and clearer download speed
-- v1.0.1 — Voice2Sub v1.0.1 — Audio Quality Enhancement speed and stop/cancel stability
-- v1.0.0 — Voice2Sub v1.0.0 — Initial public release
-
-You do not need to attach installers if you want downloads to go through the official website. Add this line to each release note:
-
-Download Voice2Sub: https://voice2sub.pro.vn/download
+Keep `SUPPORT.md`, `SECURITY.md` and issue templates aligned with available support channels without exposing private user information.
