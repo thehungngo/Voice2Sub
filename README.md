@@ -6,7 +6,7 @@
 
 ## Latest release: v1.1.5
 
-Released December 30, 2026. This maintenance update refreshes the desktop interface libraries and bundled .NET 10 runtime, and improves how optional installation statistics distinguish a first installation from an app upgrade. Your usual subtitle generation, editing and export workflow stays the same.
+Released December 30, 2026. Version 1.1.5 updates the desktop application’s interface components.
 
 [Release notes](https://github.com/thehungngo/Voice2Sub/releases/latest) · [Changelog](CHANGELOG.md)
 

@@ -6,7 +6,7 @@
 
 ## Phiên bản mới nhất: v1.1.5
 
-Phát hành ngày 30/12/2026. Bản cập nhật bảo trì nâng cấp thư viện giao diện desktop và bộ chạy .NET 10 đi kèm, đồng thời cải thiện cách phân biệt lần cài đặt đầu tiên và lần nâng cấp trong thống kê sử dụng tùy chọn. Quy trình tạo, chỉnh sửa và xuất phụ đề vẫn không thay đổi.
+Phát hành ngày 30/12/2026. Phiên bản 1.1.5 cập nhật các thành phần giao diện của ứng dụng.
 
 [Ghi chú phát hành](https://github.com/thehungngo/Voice2Sub/releases/latest) · [Lịch sử phiên bản](CHANGELOG.md)
 
