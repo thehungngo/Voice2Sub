@@ -1,19 +1,16 @@
-# Support
+# Voice2Sub Support
 
-For Voice2Sub support, please use one of these options:
+Start with the [official download and installation page](https://voice2sub.pro.vn/download), [release notes](https://voice2sub.pro.vn/whats-new), or [Linux installation guide](https://voice2sub.pro.vn/download/linux). Use [GitHub Issues](https://github.com/thehungngo/Voice2Sub/issues) for reproducible bugs and feature requests.
 
-- Website: https://voice2sub.pro.vn/
-- Download page: https://voice2sub.pro.vn/download
-- What's new: https://voice2sub.pro.vn/whats-new
-- GitHub Issues: use the bug report or feature request templates in this repository.
+## What to include in a bug report
 
-When reporting a problem, please include:
+- Installed Voice2Sub version, OS version, architecture, and install method (Windows MSI, Microsoft Store, macOS DMG, Linux DEB or portable).
+- A short description, expected outcome, steps to reproduce, and the actual result.
+- For transcription or performance issues: selected model, processing device (CPU/CUDA/Metal), GPU/driver if applicable, media type, and export format.
+- A relevant, **redacted** screenshot or log excerpt if safe to share.
 
-- Voice2Sub version
-- Operating system and version
-- CPU/GPU information if the issue relates to CUDA, Metal, performance or model execution
-- What file type you used, if relevant
-- Steps to reproduce
-- Screenshot or log excerpt if available
+Do not post personal media, subtitles/transcripts, license keys, account identifiers, credentials, private file paths, or full diagnostic bundles containing sensitive data. For security vulnerabilities, follow [SECURITY.md](SECURITY.md). For account or licensing support, use the contact details on the [official site](https://voice2sub.pro.vn/).
 
-Please do not upload private audio/video files publicly unless you are sure they are safe to share.
+## Update troubleshooting
+
+Check current version availability on the official site. The Microsoft Store follows its own release process; use that channel's normal update flow if installed through Store. Direct-download builds have their own update path. On macOS follow the instructions included in the DMG; on Linux choose the package matching your system and libraries. Do not install unofficial binaries or disable device-wide security protections.

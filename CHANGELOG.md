@@ -2,6 +2,20 @@
 
 This changelog mirrors the public Voice2Sub release history from the official website and GitHub releases.
 
+## v1.1.5 — Desktop interface and installation reporting
+
+**Date:** 2026-12-30
+
+The desktop interface libraries and bundled .NET 10 runtime have been updated. Subtitle creation, editing and export continue to work as before.
+
+### Changes
+
+- Updated desktop UI components and the bundled .NET 10 runtime.
+- Reopening the same version does not queue another first-install event for the same app profile.
+- The first launch after an upgrade is recorded separately from a new installation in optional launch statistics.
+
+In-app updates to this version require 1.1.4; use the [official manual installer](https://voice2sub.pro.vn/download) for older versions. Microsoft Store publication follows a separate schedule.
+
 ## v1.1.4 — Reliability, safer downloads and smoother upgrades
 
 Date: 2026-07-25  
