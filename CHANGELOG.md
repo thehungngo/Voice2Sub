@@ -2,6 +2,22 @@
 
 This changelog mirrors the public Voice2Sub release history from the official website and GitHub releases.
 
+## v1.2.0 - TinyASR and Whisper, AI Recheck and more flexible Free usage
+
+Date: 2027-01-01
+Channel: stable
+
+- Added TinyASR, a lightweight local speech recognition engine with downloadable language packs. Whisper remains available for subtitle generation, compatible GPU acceleration and English subtitle output.
+- TinyASR can detect the spoken language automatically. If the required pack is missing or the language is uncertain, the app offers a download or manual language selection.
+- Language packs are managed in one place for generation and editing, with up to three parallel downloads and individual progress, cancellation and resumption.
+- AI Recheck lets you re-recognize the audio for an individual subtitle line in the editor, compare the suggested text with the original and apply it only when you choose.
+- More flexible Free usage: 10 TinyASR files per 24-hour window, unlimited file count with Whisper Tiny/Base, and a shared allowance of three files with Whisper Small/Medium/Large. Free generation remains limited to 40 minutes per file; AI Recheck has a separate allowance of 10 per window.
+- All five export formats (SRT, VTT, TXT, LRC and CSV) and optional audio enhancement or noise filtering are now available to Free and Pro users.
+- Native system notifications let you know when subtitle generation finishes, with controls for notification types and sound.
+- Improved subtitle timing for media with delayed audio or gaps in its timeline, helping exported captions and audio previews stay aligned with the original recording.
+
+Direct-download users on 1.1.4 or 1.1.5 can now upgrade directly to 1.2.0 in the app. See [official downloads](https://voice2sub.pro.vn/download). At the time of this release, the Microsoft Store update was awaiting certification and publication.
+
 ## v1.1.5 — Desktop interface component update
 
 **Date:** 2026-12-30

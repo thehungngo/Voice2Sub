@@ -38,9 +38,9 @@ Windows MSI / Microsoft Store / macOS DMG / Linux DEB / Linux portable
 - macOS:
 - Linux:
 
-## Model and processing device (if relevant)
+## Recognition engine and processing device (if relevant)
 
-Selected model, CPU/CUDA/Metal, GPU/driver version if applicable.
+TinyASR or Whisper; selected spoken language, language pack or model; CPU/CUDA/Metal, GPU/driver version if applicable.
 
 ## Input file type
 
@@ -48,7 +48,7 @@ Example: MP4, MOV, MKV, MP3, WAV, SRT, VTT
 
 ## Export format
 
-Example: SRT, VTT, TXT, LRC, CSV, JSON
+Example: SRT, VTT, TXT, LRC, CSV
 
 ## Logs or screenshots
 

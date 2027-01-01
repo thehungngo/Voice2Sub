@@ -6,7 +6,7 @@ This repository is a public product and support repository, not the application 
 
 - Description: Local-first AI subtitle generator and editor for Windows, macOS, and Linux.
 - Website: https://voice2sub.pro.vn/
-- Topics: subtitle-generation, speech-to-text, transcription, local AI, Whisper, platform and acceleration terms that reflect the actual app.
+- Topics: subtitle-generation, speech-to-text, transcription, local AI, TinyASR, Whisper, platform and acceleration terms that reflect the actual app.
 
 ## Publishing a new public version
 
